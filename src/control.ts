@@ -1,4 +1,4 @@
-import type { BaileysEventMap } from "@whiskeysockets/baileys";
+import type { BaileysEventMap } from "baileys";
 import type { WAMessage, WASocket } from "baileys";
 import { EventOnStartup } from "./decorators/on-startup.decorator";
 import { DecoratorParameters } from "./decorators/types";

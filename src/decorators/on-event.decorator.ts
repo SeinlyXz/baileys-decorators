@@ -1,5 +1,5 @@
 // File: onEventDecorator.ts
-import type { BaileysEventMap } from "@whiskeysockets/baileys";
+import type { BaileysEventMap } from "baileys";
 import { eventStore } from "../store/event-store";
 import type { DecoratorParameters } from "./types";
 
